@@ -2,7 +2,7 @@
 
 **Name:** Bright Bortey Sackey
 **Student ID:** 22468444
-**Repository:** https://github.com/YOUR-USERNAME/dcit201-assignment2-php-22468444
+**Repository:** https://github.com/sackeybright30-blip/dcit201-assignment2-php-22468444
 
 ## How to run
 You need PHP 8.1 or later. From the top folder of the repository:
